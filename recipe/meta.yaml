@@ -5,12 +5,12 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/v/visioplot/visioplot-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/v/visioplot/visioplot-{{ version }}.tar.gz
   sha256: 976f271020f7f55f392befff5bd88f8da01a326311941052c1361178aa8e718e
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   host:
